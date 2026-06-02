@@ -3,7 +3,7 @@ class ReadAnything < Formula
   homepage "https://github.com/typehead/read-anything"
   version "0.1.0"
   url "https://github.com/typehead/homebrew-tap/releases/download/v0.1.0/Read-Anything-0.1.0-arm64.zip"
-  sha256 "26aefffba978e925b965574306e77fa20f8ed29d3d4ee193e227410d52b8405f"
+  sha256 "9ed7b50e3b2d227d1884c9dc9ae7e3a9759dc24325fbbdcf046847799e6fa5fc"
   depends_on macos: :ventura
 
   on_intel do
