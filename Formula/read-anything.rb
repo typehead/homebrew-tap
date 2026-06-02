@@ -2,7 +2,7 @@ class ReadAnything < Formula
   desc "Menu bar app that reads selected text aloud with local Kokoro TTS"
   homepage "https://github.com/typehead/read-anything"
   version "0.1.0"
-  url "https://github.com/typehead/read-anything/releases/download/v0.1.0/Read-Anything-0.1.0-arm64.zip"
+  url "https://github.com/typehead/homebrew-tap/releases/download/v0.1.0/Read-Anything-0.1.0-arm64.zip"
   sha256 "26aefffba978e925b965574306e77fa20f8ed29d3d4ee193e227410d52b8405f"
   depends_on macos: :ventura
 
